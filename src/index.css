@@ -9,6 +9,54 @@
   --border: rgba(255, 255, 255, 0.08);
   --glass-bg: rgba(18, 18, 18, 0.6);
   --glass-border: rgba(255, 255, 255, 0.05);
+
+  --title-gradient-start: #ffffff;
+  --title-gradient-end: #a5a5a5;
+  --card-bg-front: rgba(18, 18, 18, 0.7);
+  --exp-company-start: #ffffff;
+  --exp-company-end: #94a3b8;
+  --exp-date-bg: rgba(255, 255, 255, 0.05);
+  --exp-date-border: rgba(255, 255, 255, 0.05);
+  --header-nav-bg: rgba(255, 255, 255, 0.03);
+  --header-nav-hover: rgba(255, 255, 255, 0.1);
+  --cert-icon-bg: rgba(99, 102, 241, 0.1);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-shadow: none;
+  --btn-outline-hover: rgba(255, 255, 255, 0.05);
+  
+  --bg-gradient: radial-gradient(circle at top left, rgba(99, 102, 241, 0.08), transparent 40%),
+                 radial-gradient(circle at bottom right, rgba(99, 102, 241, 0.05), transparent 40%);
+}
+
+:root[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border: rgba(0, 0, 0, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-border: rgba(0, 0, 0, 0.05);
+
+  --title-gradient-start: #0f172a;
+  --title-gradient-end: #64748b;
+  --card-bg-front: rgba(255, 255, 255, 0.7);
+  --exp-company-start: #0f172a;
+  --exp-company-end: #475569;
+  --exp-date-bg: rgba(0, 0, 0, 0.04);
+  --exp-date-border: rgba(0, 0, 0, 0.05);
+  --header-nav-bg: rgba(0, 0, 0, 0.03);
+  --header-nav-hover: rgba(0, 0, 0, 0.05);
+  --cert-icon-bg: rgba(79, 70, 229, 0.1);
+  --card-border: rgba(0, 0, 0, 0.1);
+  --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+  --btn-outline-hover: rgba(0, 0, 0, 0.05);
+
+  --bg-gradient: radial-gradient(circle at top left, rgba(99, 102, 241, 0.15), transparent 35%),
+                 radial-gradient(circle at bottom right, rgba(99, 102, 241, 0.1), transparent 40%),
+                 radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.8), transparent 60%);
 }
 
 * {
@@ -20,6 +68,8 @@
 body {
   font-family: 'Inter', sans-serif;
   background-color: var(--bg-primary);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
   color: var(--text-primary);
   line-height: 1.6;
   overflow-x: hidden;
@@ -61,7 +111,7 @@ section {
   font-weight: 700;
   margin-bottom: 3rem;
   text-align: center;
-  background: linear-gradient(135deg, #fff 0%, #a5a5a5 100%);
+  background: linear-gradient(135deg, var(--title-gradient-start) 0%, var(--title-gradient-end) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -90,10 +140,11 @@ section {
 .btn-outline {
   background: transparent;
   border: 1px solid var(--border);
+  color: var(--text-primary);
 }
 
 .btn-outline:hover {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--btn-outline-hover);
   box-shadow: none;
 }
 
@@ -124,7 +175,7 @@ section {
 .nav-links {
   display: flex;
   gap: 0.25rem;
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--header-nav-bg);
   padding: 0.35rem;
   border-radius: 100px;
   border: 1px solid var(--border);
@@ -143,7 +194,7 @@ section {
 
 .nav-link:hover {
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--header-nav-hover);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
@@ -283,12 +334,13 @@ section {
   height: 100%;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
-  background: rgba(18, 18, 18, 0.7);
+  background: var(--card-bg-front);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   padding: 2.5rem;
   border-radius: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--card-shadow);
   display: flex;
   flex-direction: column;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
@@ -349,7 +401,7 @@ section {
 
 .exp-role {
   font-size: 1.5rem;
-  color: #fff;
+  color: var(--text-primary);
   font-weight: 700;
   margin-bottom: 0;
   text-align: center;
@@ -367,10 +419,21 @@ section {
   color: var(--accent);
 }
 
+.exp-company-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 6px;
+  object-fit: contain;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
 .exp-company {
   font-size: 1.15rem;
   font-weight: 600;
-  background: linear-gradient(90deg, #fff, #94a3b8);
+  background: linear-gradient(90deg, var(--exp-company-start), var(--exp-company-end));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -379,10 +442,10 @@ section {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--exp-date-bg);
   padding: 0.5rem 1rem;
   border-radius: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--exp-date-border);
   font-size: 0.85rem;
   color: var(--text-secondary);
   font-weight: 500;
@@ -498,7 +561,7 @@ section {
 
 .cert-card-icon {
   color: var(--accent);
-  background: rgba(99, 102, 241, 0.1);
+  background: var(--cert-icon-bg);
   padding: 0.75rem;
   border-radius: 8px;
   flex-shrink: 0;

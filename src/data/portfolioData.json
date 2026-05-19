@@ -1,0 +1,139 @@
+{
+  "hero": {
+    "greeting": "Hi there, I'm",
+    "name": "Mohit Kandpal",
+    "role": "Associate Staff Engineer @ Nagarro",
+    "description": "With over 6 years of experience developing enterprise applications using Java, Spring Boot, and Angular, I specialize in Data Structures and Algorithms to solve complex engineering challenges, bridging the gap between technical solutions and business needs.",
+    "email": "mohit.mcs17.du@gmail.com",
+    "resumeLink": "/Source/Mohit_Kandpal_CV.pdf",
+    "imagePath": "/Source/Mohit_Kandpal.jpg"
+  },
+  "experiences": [
+    {
+      "role": "Associate Staff Engineer",
+      "company": "Nagarro",
+      "companyLogo": "https://www.google.com/s2/favicons?domain=nagarro.com&sz=128",
+      "date": "July 2025 - Present",
+      "description": [
+        "Modernized legacy GWT-based screens by revamping them with Spring Boot and Angular, improving performance, maintainability, and user experience.",
+        "Implemented custom scripts to proactively fix security vulnerabilities, enhancing the overall security posture of the product."
+      ]
+    },
+    {
+      "role": "Module Lead Software Engineer",
+      "company": "Intellicus Technologies",
+      "companyLogo": "https://www.google.com/s2/favicons?domain=intellicus.com&sz=128",
+      "date": "July 2024 - July 2025",
+      "description": [
+        "Dynamic Grid Control: Built a high-performance grid control with optimized rendering, enhancing product responsiveness and scalability for large datasets.",
+        "Progressive Scroll Mechanism: Engineered a progressive scroll mechanism to efficiently render large datasets in chunks, reducing data rendering time by 70%."
+      ]
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Intellicus Technologies",
+      "companyLogo": "https://www.google.com/s2/favicons?domain=intellicus.com&sz=128",
+      "date": "April 2022 - July 2024",
+      "description": [
+        "Collaborative Commenting and Annotation: Created a commenting module enabling seamless collaboration among thousands of users.",
+        "Shift Bidding: Engineered a full-stack bidding module to optimize workforce scheduling. Adopted by CBSL, Teleperformance, and Tata Play.",
+        "MTD Build Pipelines: Engineered a Java-based pipeline to construct multidimensional cubes for real-time analysis.",
+        "High-Speed View Improvements: Enhanced OLAP system performance by 50% using multithreading, object pooling, and sockets."
+      ]
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Intellicus Technologies",
+      "companyLogo": "https://www.google.com/s2/favicons?domain=intellicus.com&sz=128",
+      "date": "July 2020 - April 2022",
+      "description": [
+        "Data File Upload: Built an upload tool to streamline the ETL process by validating data before insertion, reducing job failures.",
+        "Solution Explorer: Developed a configurable solution designer to navigate storylines from a single screen."
+      ]
+    },
+    {
+      "role": "Associate Software Engineer",
+      "company": "Impetus",
+      "companyLogo": "https://www.google.com/s2/favicons?domain=impetus.com&sz=128",
+      "date": "June 2019 - July 2020",
+      "description": [
+        "Bulk Operations Management: Crafted Java API solutions to streamline bulk operations, reducing manual workload.",
+        "Advanced Visualizations: Revitalized visual representations by integrating modern charts using AmCharts 4."
+      ]
+    }
+  ],
+  "skills": {
+    "categories": [
+      {
+        "title": "Languages & Frameworks",
+        "iconName": "Code2",
+        "items": [
+          { "name": "Java", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" },
+          { "name": "C++", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" },
+          { "name": "Spring Boot", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" },
+          { "name": "Hibernate", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" },
+          { "name": "Angular", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" }
+        ]
+      },
+      {
+        "title": "Web & API",
+        "iconName": "Layout",
+        "items": [
+          { "name": "Javascript", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" },
+          { "name": "HTML5", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" },
+          { "name": "CSS3", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" },
+          { "name": "jQuery", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" },
+          { "name": "REST API", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" },
+          { "name": "JSON", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" }
+        ]
+      },
+      {
+        "title": "Database & Cloud",
+        "iconName": "Database",
+        "items": [
+          { "name": "SQL Server", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" },
+          { "name": "MySQL", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" },
+          { "name": "AWS", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" }
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "title": "AWS Certified Developer Associate",
+        "issuer": "Amazon Web Services",
+        "iconName": "ShieldCheck"
+      },
+      {
+        "title": "Spring & Hibernate for Beginners",
+        "issuer": "Udemy",
+        "iconName": "Award"
+      },
+      {
+        "title": "AI and Developer Productivity",
+        "issuer": "Online",
+        "iconName": "Award"
+      },
+      {
+        "title": "Master Microservices with Spring Boot",
+        "issuer": "Udemy",
+        "iconName": "Award"
+      },
+      {
+        "title": "Complete Angular 11 from Zero To Hero",
+        "issuer": "Udemy",
+        "iconName": "Award"
+      },
+      {
+        "title": "Star of the Month (10x Awardee)",
+        "issuer": "Intellicus Technologies",
+        "iconName": "Trophy"
+      }
+    ]
+  },
+  "footer": {
+    "github": "https://github.com/MohitKandpal",
+    "linkedin": "https://linkedin.com/in/mohitkandpal/",
+    "email": "mohit.mcs17.du@gmail.com",
+    "text": "Built with React & Vite."
+  }
+}
